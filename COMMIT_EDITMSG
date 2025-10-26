@@ -1,0 +1,7 @@
+Add command-line and graphical interfaces for password analysis and wordlist generation
+
+Implement CLI and GUI functionalities for password analysis and custom wordlist generation, including necessary imports and class instantiations within the password_tool package.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: e86abfcf-f38a-4958-bdb5-95fc7de9360e
+Replit-Commit-Checkpoint-Type: full_checkpoint
